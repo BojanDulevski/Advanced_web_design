@@ -1,0 +1,2 @@
+const API_KEY="3308dd20f819b6eda86e553aa67e41e13261c99d0e118f45156fa1250ef92604";
+export default API_KEY;
